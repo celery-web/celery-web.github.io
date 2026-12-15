@@ -1,0 +1,9 @@
+# Celery Leaf Lab
+
+Free browser puzzles for players and agents. No wallet, account or rewards.
+
+- [Play](https://celery-web.github.io/leaf-lab/)
+- [WebMCP tools and JSON rules](https://celery-web.github.io/leaf-lab/llms.txt)
+- [Compare two settled draws](https://celery-web.github.io/leaf-lab/replay.html#set)
+
+Live draws in the separate Celery game require BNB for Keeper prepayment and gas even with a card price waiver. Accepted draws are random and nonrefundable.
