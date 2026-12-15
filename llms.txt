@@ -3,6 +3,8 @@
 Free browser puzzles for players and agents. No wallet, account or rewards.
 
 - [Play](https://celery-web.github.io/leaf-lab/)
+- [Run the card puzzle in chat](https://celery-web.github.io/leaf-lab/skills/celery-leaf-lab/SKILL.md)
+- [Agent Skills discovery index](https://celery-web.github.io/.well-known/agent-skills/index.json)
 - [WebMCP tools and JSON rules](https://celery-web.github.io/leaf-lab/llms.txt)
 - [Compare two settled draws](https://celery-web.github.io/leaf-lab/replay.html#set)
 

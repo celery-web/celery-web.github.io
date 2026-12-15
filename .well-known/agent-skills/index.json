@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "celery-leaf-lab",
+      "type": "archive",
+      "description": "Play Celery Leaf Lab in chat. Host a free pixel card puzzle, judge a 1,000-point build, run a two-player attack and speed relay, or solve a Bronze set challenge. Use for Celery practice, 配点挑战 and 集卡小游戏. Works offline without a wallet.",
+      "url": "/.well-known/agent-skills/celery-leaf-lab.zip",
+      "digest": "sha256:19efcd030362875d969212e11de75bdf3fbf04a6ed6e76ac2a4bd730b63dea3c"
+    }
+  ]
+}
