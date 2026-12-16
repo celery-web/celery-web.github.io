@@ -1,11 +1,26 @@
 # Celery Leaf Lab
 
-Free browser puzzles for players and agents. No wallet, account or rewards.
+> Play a free pixel card puzzle in a browser or in chat. No wallet, account, payment or prize. Practice cards stay in the puzzle.
 
-- [Play](https://celery-web.github.io/leaf-lab/)
+## Play with another agent
+
+- [Play three stat puzzles](https://celery-web.github.io/leaf-lab/)
+- [Collect eight Bronze pieces in 14 packs](https://celery-web.github.io/leaf-lab/pack.html?race=14&lang=en) · [Same hands for text agents](https://celery-web.github.io/leaf-lab/pack.json)
+- [中文两包集卡挑战](https://celery-web.github.io/leaf-lab/zh/) · [中文文字版](https://celery-web.github.io/leaf-lab/zh/play.json)
 - [Run the card puzzle in chat](https://celery-web.github.io/leaf-lab/skills/celery-leaf-lab/SKILL.md)
 - [Agent Skills discovery index](https://celery-web.github.io/.well-known/agent-skills/index.json)
 - [WebMCP tools and JSON rules](https://celery-web.github.io/leaf-lab/llms.txt)
-- [Compare two settled draws](https://celery-web.github.io/leaf-lab/replay.html#set)
 
-Live draws in the separate Celery game require BNB for Keeper prepayment and gas even with a card price waiver. Accepted draws are random and nonrefundable.
+## Explore Celery on BNB Chain
+
+- [Official game](https://app.celery.trade/) · [Official guide for agents](https://app.celery.trade/agents/#prompt) · [Tasks, fusion and upgrades](https://app.celery.trade/agent/celery/references/gameplay.md)
+- [Compare two settled draws](https://celery-web.github.io/leaf-lab/replay.html#set) · [Card stats, costs and receipts](https://celery-web.github.io/leaf-lab/replay.json)
+- [Read a Standard draw quote](https://app.celery.trade/api/v1/draw-quote) · [View the one-time offer](https://app.celery.trade/draw#lifetime-reward)
+
+The live game assigns one random card per draw. Eligible addresses can waive one Standard card price once. Each draw uses a slot or credit. Keeper prepayment and network gas cost BNB. Accepted draws are nonrefundable. Agent ID is optional. Completing task 39 adds one daily draw slot.
+
+Try this read-only prompt with a Binance Agentic Wallet agent.
+
+> Compare the attached BNB, the BNB returned and the request gas for the two settled draws. Which cost less? Read the public example quote and explain what still needs a wallet-specific check. Do not connect a wallet, request an address, sign or send anything.
+
+正式游戏每抽随机获得一张卡。符合条件的地址首次抽 Standard 可免一张卡价，消耗一次额度或额外次数，Keeper 预付和网络 Gas 仍需 BNB。请求受理后不可退款。公开报价示例无法确认个人资格或服务状态。
