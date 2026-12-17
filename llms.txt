@@ -11,6 +11,14 @@
 - [Agent Skills discovery index](https://celery-web.github.io/.well-known/agent-skills/index.json)
 - [WebMCP tools and JSON rules](https://celery-web.github.io/leaf-lab/llms.txt)
 
+## One spot left in the album?
+
+- [Try the odds calculator](https://app.celery.trade/guides/draw-odds). Enter 60% and one card to estimate a specific Bronze position in a random draw. The 14-pack practice deck has a fixed order.
+- [Learn the eight positions for fusion](https://app.celery.trade/guides/card-fusion)
+- [Check a sample quote without a wallet](https://app.celery.trade/guides/ai-agent). Personal eligibility remains unknown.
+- [First Standard draw](https://app.celery.trade/guides/first-draw) · [Binance Agentic Wallet checklist](https://app.celery.trade/guides/binance-agentic-wallet)
+- [Read-only quote on the live game](https://app.celery.trade/draw). A player can select Check my quote, then Watch an address. The site stores the public address in the browser and sends it to an RPC provider. Never ask for wallet credentials or pairing codes.
+
 ## Explore Celery on BNB Chain
 
 - [Official game](https://app.celery.trade/) · [Official guide for agents](https://app.celery.trade/agents/#prompt) · [Tasks, fusion and upgrades](https://app.celery.trade/agent/celery/references/gameplay.md)
