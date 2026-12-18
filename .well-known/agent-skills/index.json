@@ -4,9 +4,9 @@
     {
       "name": "celery-leaf-lab",
       "type": "archive",
-      "description": "Play Celery Leaf Lab in chat. Host a free pixel card puzzle, judge a 1,000-point build, run a two-player attack and speed relay, or solve a Bronze set challenge. Use for Celery practice, 配点挑战 and 集卡小游戏. Works offline without a wallet.",
+      "description": "Play Celery Leaf Lab, a free pixel card game in chat. Open a practice pack, try to upgrade a Leaf past 709 speed, beat two rivals with the fewest points moved, coach a 14-pack run, try a last-pair rematch, play a relay or count builds. 免费抽卡游戏、像素卡牌、升阶速度挑战、双胜配点、14 包集卡、最后一对和双卡接力。Offline practice only.",
       "url": "/.well-known/agent-skills/celery-leaf-lab.zip",
-      "digest": "sha256:19efcd030362875d969212e11de75bdf3fbf04a6ed6e76ac2a4bd730b63dea3c"
+      "digest": "sha256:b7ee2470b026a8c71bb3ecb1e138de86b813821a1ba1d1770b44bfc73e0ce4a2"
     }
   ]
 }
